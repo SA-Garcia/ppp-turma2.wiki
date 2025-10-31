@@ -1,5 +1,3 @@
-# Critérios de Aceite
-
 - O cadastro de cidadão só é permitido com nome, e-mail único e senha válidos.
 - O cadastro de servidor público só é permitido com nome, e-mail único, senha e órgão válidos.
 - O login retorna um token JWT válido para autenticação nas rotas protegidas.
