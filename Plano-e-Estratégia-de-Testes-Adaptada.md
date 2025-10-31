@@ -81,3 +81,21 @@ _Basado na ISO-29119-3._
 | 9.1 | Servidor autenticado                                  | Dados básicos retornados (200)     | API      |
 | 9.2 | Cidadão autenticado                                   | Erro de permissão (403)            | API      |
 | 9.3 | ID inexistente                                        | Erro de não encontrado (404)       | API      |
+
+## 4. Missões de Teste Exploratórios
+
+As missões abaixo foram elaboradas utilizando a Heurística VADER, gerenciamento de sessões baseado nas mentalidades de Glenford Myers e Michael Bolton, além da técnica de Partição de Equivalência.
+
+- **Missão 1:** Explore a API como um cidadão, variando entradas válidas e inválidas nos campos de cadastro e login. Tente diferentes combinações de dados (válidos, mínimos, máximos, inválidos, vazios) para identificar falhas de validação e autenticação.
+
+- **Missão 2:** Como servidor público, explore a alteração de status de ocorrências. Teste transições válidas e inválidas, tente alterar status sem autenticação, com token de cidadão, e com valores fora do domínio permitido.
+
+- **Missão 3:** Investigue a exposição de dados sensíveis. Tente acessar dados de servidores públicos como cidadão, e verifique se informações como senha e e-mail não são expostas em nenhuma resposta.
+
+- **Missão 4:** Realize testes de acessibilidade e permissões. Tente acessar endpoints protegidos sem token, com token inválido, e com diferentes papéis de usuário, validando as respostas de erro e mensagens retornadas.
+
+- **Missão 5:** Utilize a partição de equivalência para explorar o cadastro de incidentes, variando tipos de ocorrência e tamanhos de descrição.
+
+- **Missão 6:** Durante uma sessão de 30 minutos, registre todas as descobertas, comportamentos inesperados, mensagens de erro e possíveis melhorias de usabilidade, seguindo o gerenciamento de testes baseado em sessão.
+
+
